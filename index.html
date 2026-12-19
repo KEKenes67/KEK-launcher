@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEK Launcher</title>
+<style>
+:root{--purple:#9b5cff;--pink:#c084fc;--bg:#090711;--panel:#151020}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 75% 15%,#44206c 0,transparent 34%),radial-gradient(ellipse at 15% 85%,#251044 0,transparent 40%),var(--bg);overflow-x:hidden}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid #ffffff14;background:#0b0813aa;backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px}.logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#b46cff,#6825c9);box-shadow:0 0 25px #9b5cff77;font-size:24px}
+.status{font-size:12px;color:#c9a6ff;border:1px solid #7545aa;border-radius:30px;padding:8px 13px;letter-spacing:1px}
+main{max-width:1100px;margin:0 auto;padding:70px 24px 45px;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;min-height:calc(100vh - 130px)}
+.eyebrow{color:#c49aff;letter-spacing:4px;font-size:12px;font-weight:700}.hero h1{font-size:clamp(46px,7vw,78px);line-height:.98;margin:18px 0}.hero h1 span{color:#b77aff;text-shadow:0 0 30px #a855f766}.hero p{color:#b9afc8;line-height:1.7;max-width:440px}
+.panel{padding:30px;border:1px solid #a66aff55;border-radius:25px;background:linear-gradient(145deg,#21152fdd,#100c19ee);box-shadow:0 20px 80px #0008,0 0 45px #8b45d522}
+.panel h2{margin:0 0 7px;font-size:23px}.sub{color:#a99bb8;font-size:13px;margin:0 0 24px}
+label{display:block;font-size:12px;color:#c9b8dc;margin-bottom:9px;letter-spacing:1px}
+select{width:100%;padding:15px;color:#fff;background:#0e0a17;border:1px solid #76509b;border-radius:12px;font-size:15px;outline:none}
+button{width:100%;margin-top:18px;padding:17px;border:0;border-radius:13px;color:white;font-weight:900;font-size:17px;letter-spacing:2px;background:linear-gradient(100deg,#7c35d4,#b45cff);box-shadow:0 0 28px #9b5cff66;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);box-shadow:0 0 40px #b46cffaa}button:active{transform:scale(.99)}
+.note{min-height:36px;margin-top:14px;text-align:center;color:#d9c4f4;font-size:12px;line-height:1.5}
+footer{text-align:center;color:#766b83;font-size:11px;padding:18px;border-top:1px solid #ffffff10;letter-spacing:1px}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:35px;padding-top:55px}.hero{text-align:center}.hero p{margin-inline:auto}header{padding:0 5%}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">K</div><span>KEK LAUNCHER</span></div><div class="status">● WEB EDITION</div></header>
+<main>
+<section class="hero"><div class="eyebrow">YOUR GAME. YOUR WORLD.</div><h1>Oyuna<br><span>hazır mısın?</span></h1><p>Yeni dünyalara açıl. Sürümünü seç ve KEK Launcher deneyimine katıl.</p></section>
+<section class="panel"><h2>Oyuna giriş</h2><p class="sub">Minecraft Java sürümünü seç.</p><label for="version">MINECRAFT SÜRÜMÜ</label><select id="version"><option selected>26.4</option><option>26.3</option><option>26.2</option><option>26.1</option><option>1.21.11</option><option>1.21.8</option><option>1.21.5</option><option>1.20.4</option><option>1.20.1</option><option>1.19.4</option><option>1.18.2</option><option>1.16.5</option></select><button id="play">▶ &nbsp; OYNA</button><div class="note" id="note">Sürümünü seç ve hazır olduğunda OYNA'ya bas.</div></section>
+</main>
+<footer>KEK LAUNCHER • WEB EDITION • FAN PROJECT</footer>
+<script>
+const version=document.getElementById('version'),note=document.getElementById('note');
+document.getElementById('play').addEventListener('click',()=>{
+ note.textContent=`${version.value} seçildi! Bu web demosunda Minecraft henüz başlatılamıyor. Gerçek başlatma için yardımcı masaüstü uygulaması gereklidir.`;
+});
+</script>
+</body></html>
